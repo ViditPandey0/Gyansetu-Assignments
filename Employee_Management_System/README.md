@@ -1,0 +1,1 @@
+A responsive Employee Management System built with HTML, CSS, and JavaScript. It allows users to add, search, update, and delete employee records with a clean and user-friendly interface.
